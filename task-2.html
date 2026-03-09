@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Creative Web Application</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <nav>
+        <h1 id="projectTitle">Creative Web Application</h1>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Tasks</a></li>
+        </ul>
+        </nav>
+        <div class="container">
+            <div class="card">
+                <h3>Change Project Title</h3>
+                <input type="text" id="titleInput" placeholder="Enter new title">
+                <button id="titleBtn">Update Title</button>
+            </div>
+            <div class="card">
+                <h3>Contact Form</h3>
+                <form id="contactForm">
+                    <input type="text" id="name" placeholder="Your Name">
+                    <span class="error" id="nameError"></span>
+                    <input type="email" id="email" placeholder="Your Email">
+                    <span class="error" id="emailError"></span>
+                    <textarea id="message" rows="4" placeholder="Your Message"></textarea>
+                    <span class="error" id="messageError"></span>
+                    <button type="submit">Submit</button>
+                    <div class="success" id="successMsg"></div>
+                </form>
+           </div>
+            <div class="card">
+                <h3>Dynamic To-Do List</h3>
+                <input type="text" id="taskInput" placeholder="Enter new task">
+                <button id="taskBtn">Add Task</button>
+                <ul id="taskList"></ul>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
